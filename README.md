@@ -9,7 +9,7 @@
 
 <p>🇯🇴 Jordan | Software Engineering</p>
 
-<p><i>Learning today, building tomorrow ✨</i></p>
+<p><i>Learning today, building tomorrow</i></p>
 
 <img src="https://img.shields.io/badge/C++-FFCBE3?style=for-the-badge&logo=cplusplus&logoColor=9D2864"/>
 <img src="https://img.shields.io/badge/GitHub-FFE5F0?style=for-the-badge&logo=github&logoColor=9D2864"/>
@@ -43,7 +43,7 @@
 <p>🎀 <b>My Passion</b></p>
 <p>Programming, creativity & learning.</p>
 
-<p>✨ <b>My Dreams</b></p>
+<p>>.< <b>My Dreams</b></p>
 <p>Becoming a great Software Engineer.</p>
 
 <p>💗 <b>Daily Reminder</b></p>
@@ -74,7 +74,7 @@
 <h2>♡ About Me</h2>
 
 <p>
-I'm a Software Engineering student who enjoys learning, exploring programming and turning ideas into real projects.
+I'm a Software Engineering student who enjoys learning exploring programming and my profile will help you if you are a learner..
 </p>
 
 <p>
