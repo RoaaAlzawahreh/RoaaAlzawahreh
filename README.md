@@ -1,15 +1,21 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:fff0f7,50:ffd6e9,100:fff5fa&height=170&section=header&text=Hi,%20I'm%20Roaa%20♡&fontSize=42&fontColor=b83276&fontAlignY=45&desc=Better%20Code%20%7C%20Bigger%20Dreams&descAlignY=70&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:FFF0F7,50:FFD6E9,100:FFF5FA&height=180&section=header&text=Hi,%20I'm%20Roaa%20♡&fontSize=46&fontColor=B83276&fontAlignY=40&desc=Software%20Engineering%20Student&descSize=17&descAlignY=68&descColor=8D4770" width="100%"/>
 
-### ♡ Turning ideas into code — one step at a time ♡
+<h3>♡ Turning ideas into code — one step at a time ♡</h3>
 
-*Computer Science Student | Future Developer*
+<p>
+  🇯🇴 Jordan &nbsp; | &nbsp; 💻 Software Engineering
+</p>
 
-🇯🇴 Jordan
+<p>
+  <i>Learning today, building tomorrow. ✨</i>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-My_Profile-f8c8df?style=flat-square&logo=github&logoColor=9d2864)](https://github.com/YOUR-USERNAME)
+<img src="https://img.shields.io/badge/C++-FFCBE3?style=for-the-badge&logo=cplusplus&logoColor=9D2864"/>
+<img src="https://img.shields.io/badge/GitHub-FFE5F0?style=for-the-badge&logo=github&logoColor=9D2864"/>
+<img src="https://img.shields.io/badge/Always%20Learning-FFF0F7?style=for-the-badge&logo=bookstack&logoColor=9D2864"/>
 
 </div>
 
@@ -19,48 +25,57 @@
 <tr>
 <td width="50%" valign="top">
 
-## ♡ Skills
+<h2>♡ Skills</h2>
 
-![C++](https://img.shields.io/badge/C++-f9d5e8?style=for-the-badge&logo=cplusplus&logoColor=9d2864)
-![Python](https://img.shields.io/badge/Python-f9d5e8?style=for-the-badge&logo=python&logoColor=9d2864)
+<p align="center">
+<img src="https://img.shields.io/badge/C++-F9D5E8?style=for-the-badge&logo=cplusplus&logoColor=9D2864"/>
+</p>
 
-![HTML](https://img.shields.io/badge/HTML-f9d5e8?style=for-the-badge&logo=html5&logoColor=9d2864)
-![CSS](https://img.shields.io/badge/CSS-f9d5e8?style=for-the-badge&logo=css3&logoColor=9d2864)
+<p align="center">
+  <i>One language at a time, one step at a time ♡</i>
+</p>
 
-![Git](https://img.shields.io/badge/Git-f9d5e8?style=for-the-badge&logo=git&logoColor=9d2864)
-![GitHub](https://img.shields.io/badge/GitHub-f9d5e8?style=for-the-badge&logo=github&logoColor=9d2864)
+<hr/>
 
-## ♡ My Projects
+<h2>♡ My Projects</h2>
 
-**Digital Clock**
-- C++
-- Windows.h
-- Time display
+<a href="https://github.com/RoaaAlZawahreh/Digital-Clock">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=RoaaAlZawahreh&repo=Digital-Clock&bg_color=FFF5FA&title_color=C02675&text_color=70445D&icon_color=E879B9&border_color=F7D5E7" width="100%"/>
+</a>
 
-**ATM System**
-- C++
-- Menu system
-- Deposit & withdrawal
+<a href="https://github.com/RoaaAlZawahreh/ATM-System">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=RoaaAlZawahreh&repo=ATM-System&bg_color=FFF5FA&title_color=C02675&text_color=70445D&icon_color=E879B9&border_color=F7D5E7" width="100%"/>
+</a>
 
 </td>
+
 <td width="50%" valign="top">
 
-## ♡ Currently Learning
+<h2>♡ Currently Learning</h2>
 
-- [x] C++ Fundamentals
-- [x] Conditional Statements
-- [x] Loops
-- [ ] Object Oriented Programming
-- [ ] Data Structures
-- [ ] Web Development
-- [ ] Algorithms
+<p>🌸 Improving C++</p>
+<p>🌸 Programming Fundamentals</p>
+<p>🌸 Problem Solving</p>
+<p>🌸 Logical Thinking</p>
 
-## ♡ My Goals
+<h2>♡ Future Goals</h2>
 
-- Become a better programmer.
-- Build creative projects.
-- Improve problem-solving skills.
-- Learn something new every day.
+<p>☐ Python</p>
+<p>☐ Object Oriented Programming</p>
+<p>☐ Data Structures</p>
+<p>☐ More Creative Projects</p>
+
+<hr/>
+
+<h2>♡ A Little About Me</h2>
+
+<p>
+I'm a Software Engineering student who enjoys learning, exploring programming and turning ideas into real projects.
+</p>
+
+<p>
+Every small project is another step towards a bigger dream. ✨
+</p>
 
 </td>
 </tr>
@@ -70,20 +85,32 @@
 
 <div align="center">
 
-## ♡ GitHub Stats ♡
+<h2>♡ GitHub Stats ♡</h2>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true&bg_color=fff5fa&title_color=c02675&icon_color=e879b9&text_color=563b50" />
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=RoaaAlZawahreh&show_icons=true&hide_border=true&bg_color=FFF5FA&title_color=C02675&icon_color=E879B9&text_color=70445D&ring_color=E879B9"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&bg_color=fff5fa&title_color=c02675&text_color=563b50" />
+<br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=rose&hide_border=true&background=FFF5FA&ring=C02675&fire=E879B9&currStreakLabel=C02675" />
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoaaAlZawahreh&layout=compact&hide_border=true&bg_color=FFF5FA&title_color=C02675&text_color=70445D"/>
+
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=RoaaAlZawahreh&theme=rose&hide_border=true&background=FFF5FA&ring=C02675&fire=E879B9&currStreakLabel=C02675"/>
+
+</div>
 
 ---
 
-### ♡ Keep going, you got this ♡
+<div align="center">
 
-*Made with love, coffee & lots of code.*
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="180"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffd6e9,100:fff5fa&height=55&section=footer" width="100%"/>
+<h3>♡ Keep going, you got this ♡</h3>
+
+<i>Made with love, coffee & lots of code.</i>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF0F7,50:FFD6E9,100:FFF5FA&height=65&section=footer" width="100%"/>
 
 </div>
